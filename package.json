@@ -1,6 +1,6 @@
 {
-  "name": "really-good-theme-for-vscode",
-  "displayName": "Really Good Theme for VSCode",
+  "name": "regothest",
+  "displayName": "Really Good Theme Studio",
   "description": "Static and dynamic themes for Visual Studio Code",
   "version": "0.1.0",
   "engines": {
@@ -21,9 +21,9 @@
     ],
     "commands": [
       {
-        "command": "really-good-theme-for-vscode.selectTheme",
+        "command": "regothest.selectTheme",
         "title": "Choose Color Theme",
-        "category": "RGTV"
+        "category": "ReGoTheSt"
       }
     ]
   },

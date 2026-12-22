@@ -1,4 +1,4 @@
-﻿name: RGTV Continuous Integration
+name: ReGoTheSt Continuous Integration
 
 on:
   push:

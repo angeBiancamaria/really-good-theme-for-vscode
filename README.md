@@ -1,6 +1,6 @@
-# Really Good Theme for VSCode (RGTV)
+# Really Good Theme Studio (ReGoTheSt)
 
-A Chaty Development Studio project. Static themes today, dynamic themes tomorrow.
+Static themes today, dynamic themes tomorrow.
 
 ## v0.1.0 — Genesis
 
@@ -14,7 +14,7 @@ npm run compile
 npm run lint
 ```
 
-Open the project in VS Code and press F5. In the Extension Development Host, open the Command Palette and run **RGTV: Choose Color Theme**, then select **Crimson Protocol**. You can also use the built-in color theme picker.
+Open the project in VS Code and press F5. In the Extension Development Host, open the Command Palette and run **ReGoTheSt: Choose Color Theme**, then select **Crimson Protocol**. You can also use the built-in color theme picker.
 
 Run `npm test` to execute the VS Code integration tests (the runner may need to download VS Code).
 

@@ -1,4 +1,4 @@
-﻿import * as assert from 'node:assert/strict';
+import * as assert from 'node:assert/strict';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import * as vscode from 'vscode';
@@ -6,7 +6,7 @@ import * as vscode from 'vscode';
 const root = path.resolve(__dirname, '../..');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
 
-suite('RGTV', () => {
+suite('ReGoTheSt', () => {
     test('Crimson Protocol is registered and its theme file exists', () => {
         const entry = manifest.contributes.themes.find(
             (theme: { label: string }) => theme.label === 'Crimson Protocol'
@@ -29,8 +29,8 @@ suite('RGTV', () => {
         }
     });
 
-    test('RGTV theme picker command is contributed and registered', async () => {
-        const commandId = 'really-good-theme-for-vscode.selectTheme';
+    test('ReGoTheSt theme picker command is contributed and registered', async () => {
+        const commandId = 'regothest.selectTheme';
 
         assert.ok(
             manifest.contributes.commands.some(
@@ -43,17 +43,17 @@ suite('RGTV', () => {
             ext => ext.packageJSON.name === manifest.name
         );
 
-        assert.ok(extension, 'RGTV extension was not found');
+        assert.ok(extension, 'ReGoTheSt extension was not found');
 
         await extension.activate();
 
-        assert.ok(extension.isActive, 'RGTV failed to activate');
+        assert.ok(extension.isActive, 'ReGoTheSt failed to activate');
 
         const commands = await vscode.commands.getCommands(true);
 
         assert.ok(
             commands.includes(commandId),
-            'RGTV theme picker command was not registered'
+            'ReGoTheSt theme picker command was not registered'
         );
     });
 });
